@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="parent-div">
+
+        <div class="headtext">
+            QR Code Generator
+        </div>
+
+
+        <h3>Paste a URL or enter text to QR code</h3>
+
+
+        <div>
+            <input type="text" id="input-box" placeholder="Enter text or URL">
+        </div>
+
+
+        <button onclick="generateQRcode()" id="GQRC-btn">Generate QR Code</button>
+
+
+        <div class="result-box-parent" id="result-box-parent">
+
+            <div id="QR-code-result">
+                <img id="QR-image" src="" alt="QR Code will appear here" style="color: white; font-weight: bold;">
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
